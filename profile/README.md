@@ -1,8 +1,11 @@
-# DZG Studio
+# DZG STUDIO
 
-<img src="../assets/dzg-logo-512.png" alt="DZG Studio" width="96">
+<img src="../assets/dzg-logo-512.png" alt="DZG STUDIO" width="96">
 
-DZG Studio LLC builds focused, privacy-first software for the Mac.
+DZG STUDIO is the independent California software studio behind Mint, Alder, Reso, and Scene. We build focused Mac software, made with care.
+
+- [Visit DZG STUDIO](https://dzgapp.com)
+- [Read our field notes](https://dzgapp.com/blog)
 
 ## Products
 
@@ -16,6 +19,28 @@ Mint cleans storage, releases memory, organizes folders, removes app leftovers, 
 - [Homebrew tap](https://github.com/dzg-studio/homebrew-mint)
 - [Mint MCP launcher](https://github.com/dzg-studio/mcp-server-mint)
 
+### Alder — Private Multilingual Dictation
+
+Alder turns speech into ready-to-use text across macOS. Recognition, optional cleanup, translation, and delivery stay on the Mac.
+
+- [Website](https://alder.dzgapp.com)
+- [Engineering notes](https://alder.dzgapp.com/blog/)
+- [Download Alder](https://alder.dzgapp.com/download)
+
+### Reso — Voice Dictation & Workflows
+
+Reso brings voice dictation, speech transcription, text cleanup, note capture, and personal workflows to Mac and iOS.
+
+- [Website](https://resoapp.xyz)
+- [Build journey](https://resoapp.xyz/build-journey)
+
+### Scene — Desktop Context, Ready When You Return
+
+Scene is exploring a deliberately smaller way to preserve work context across interruptions on the Mac.
+
+- [Website](https://scene.dzgapp.com)
+- [Product evidence](https://scene.dzgapp.com/evidence.html)
+
 ## How we build
 
 - Native experiences that respect the platform
@@ -23,4 +48,4 @@ Mint cleans storage, releases memory, organizes folders, removes app leftovers, 
 - Reviewable and recoverable actions
 - Clear pricing and license terms
 
-For product and partnership enquiries, contact [dev@dzgapp.com](mailto:dev@dzgapp.com).
+For product and partnership enquiries, contact [dev@dzgapp.com](mailto:dev@dzgapp.com). DZG Studio LLC is the legal company behind DZG STUDIO.
