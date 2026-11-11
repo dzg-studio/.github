@@ -9,15 +9,17 @@ DZG STUDIO is the independent California software studio behind Mint, Alder, Res
 
 ## Products
 
-### Mint — Mac Cleanup & File Organizer
+### Mint for Mac — Smart disk and memory, for you and your agents
 
-Mint cleans storage, releases memory, organizes folders, removes app leftovers, and redacts sensitive documents. File analysis stays on the Mac, changes are review-first, and operations are recorded in a journal with undo receipts (up to 90 days of history; trash-based actions can be undone while the items remain in the Trash).
+Mint is a Mac app that keeps disk and memory healthy for you and the AI agents working on your Mac. It gets space back, much of it without deleting a file, frees memory from apps you aren’t using, knows what coding agents leave behind, and can run on its own; agent access through CLI and MCP is available in Mint Direct.
 
-- [Website](https://mint.dzgapp.com/?utm_source=GitHub&utm_medium=referral&utm_campaign=org_profile)
-- [Documentation](https://mint.dzgapp.com/docs/?utm_source=GitHub&utm_medium=referral&utm_campaign=org_profile)
-- [Download Mint](https://mint.dzgapp.com/download/?utm_source=GitHub&utm_medium=referral&utm_campaign=org_profile)
+- [Website](https://mintstorage.app/)
+- [Guides](https://mintstorage.app/guides/)
+- [Download Mint](https://mintstorage.app/download/)
 - [Homebrew tap](https://github.com/dzg-studio/homebrew-mint)
-- [Mint MCP launcher](https://github.com/dzg-studio/mcp-server-mint)
+- [Mint for Claude Code and Cowork](https://github.com/dzg-studio/mint-claude-plugin)
+- [Mint for Cursor](https://github.com/dzg-studio/mint-cursor-plugin)
+- [Mint MCP server](https://github.com/dzg-studio/mcp-server-mint)
 
 ### Alder — Private Multilingual Dictation
 
