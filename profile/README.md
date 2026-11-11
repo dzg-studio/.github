@@ -4,8 +4,8 @@
 
 DZG STUDIO is the independent California software studio behind Mint, Alder, Reso, and Scene. We build focused Mac software, made with care.
 
-- [Visit DZG STUDIO](https://dzgapp.com)
-- [Read our field notes](https://dzgapp.com/blog)
+- [Read our latest research](https://mintstorage.app/blog/)
+- [Watch Mint Moments](https://mintstorage.app/#moments)
 
 ## Products
 
