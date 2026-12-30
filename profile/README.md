@@ -2,7 +2,7 @@
 
 <img src="../assets/dzg-studio-logo-512.png" alt="DZG STUDIO" width="96">
 
-DZG STUDIO is the independent California software studio behind Mint, Alder, Reso, and Scene. We build focused Mac software, made with care.
+DZG STUDIO is the independent California software studio behind Mint, Shepherd, and Lane. We build focused Mac software, made with care.
 
 - [Read our latest research](https://mintstorage.app/blog/)
 - [Watch Mint Moments](https://mintstorage.app/#moments)
@@ -21,27 +21,19 @@ Mint is a Mac app that keeps disk and memory healthy for you and the AI agents w
 - [Mint for Cursor](https://github.com/dzg-studio/mint-cursor-plugin)
 - [Mint MCP server](https://github.com/dzg-studio/mcp-server-mint)
 
-### Alder — Private Multilingual Dictation
+### Shepherd — Switches your Mac to your favorite headphones
 
-Alder turns speech into ready-to-use text across macOS. Recognition, optional cleanup, translation, and delivery stay on the Mac.
+Your favorite headphones, speakers and mic come first on your Mac, whenever they’re there. One click brings your headphones over from your iPhone or another Mac.
 
-- [Website](https://alder.dzgapp.com)
-- [Engineering notes](https://alder.dzgapp.com/blog/)
-- [Download Alder](https://alder.dzgapp.com/download)
+- [Website and free trial](https://dzgapp.com/shepherd/)
+- [What’s new](https://dzgapp.com/shepherd/new.html)
 
-### Reso — Voice Dictation & Workflows
+### Lane — Know your Mac, inside and out
 
-Reso brings voice dictation, speech transcription, text cleanup, note capture, and personal workflows to Mac and iOS.
+Lane shows every part of your Mac at work, the app behind it, and where more speed is hiding. Free on your Mac.
 
-- [Website](https://resoapp.xyz)
-- [Build journey](https://resoapp.xyz/build-journey)
-
-### Scene — Desktop Context, Ready When You Return
-
-Scene is exploring a deliberately smaller way to preserve work context across interruptions on the Mac.
-
-- [Website](https://scene.dzgapp.com)
-- [Product evidence](https://scene.dzgapp.com/evidence.html)
+- [Website](https://dzgapp.com/lane/)
+- [Download Lane](https://github.com/dzg-studio/lane-releases/releases/latest/download/Lane.dmg)
 
 ## How we build
 
